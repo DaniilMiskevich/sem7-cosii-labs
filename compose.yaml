@@ -1,0 +1,13 @@
+services:
+  notebook:
+    build: .
+    environment:
+      - JUPYTER_TOKEN=verysecure&reliabletoken
+    ports:
+      - 80:8888
+    volumes:
+      - jupyter-settings:/home/jovyan/.jupyter
+      - ./_labs/:/home/jovyan/work
+
+volumes:
+  jupyter-settings:
