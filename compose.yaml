@@ -7,7 +7,9 @@ services:
       - 80:8888
     volumes:
       - jupyter-settings:/home/jovyan/.jupyter
+      - julia:/opt/julia
       - ./_labs/:/home/jovyan/work
 
 volumes:
   jupyter-settings:
+  julia:
