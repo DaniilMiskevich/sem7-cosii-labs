@@ -1,7 +1,7 @@
 FROM quay.io/jupyter/julia-notebook:julia-1.12.7
 
-RUN julia -e 'using Pkg; Pkg.Apps.add("JuliaFormatter")'
-RUN python -m pip install --no-cache-dir jupyterlab-lsp jupyterlab-vim jupyterlab-code-formatter
+RUN python -m pip install --no-cache-dir jupyterlab-lsp jupyterlab-vim jupyterlab-code-formatter jupyter-collaboration
+RUN julia -e 'using Pkg; Pkg.add("LanguageServer"); Pkg.Apps.add("JuliaFormatter")'
 
 ENV PATH="${PATH}":"/opt/julia/bin"
 
