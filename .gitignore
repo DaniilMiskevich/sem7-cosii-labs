@@ -1,4 +1,4 @@
 .ipynb_checkpoints/
 .virtual_documents/
 .jupyter/
-.jupyter_ystore.db
+.jupyter_ystore.db*
